@@ -4,8 +4,8 @@ A paginated book discovery app built **twice** — once with the classic Fragmen
 
 | | |
 |---|---|
-| **`master`** | Fragments + XML, ViewBinding, RecyclerView + DiffUtil |
-| **`ComposeUI`** | Jetpack Compose, Navigation-Compose, declarative screens |
+| **`main`** | Fragments + XML, ViewBinding, RecyclerView + DiffUtil |
+| **`compose-ui`** | Jetpack Compose, Navigation-Compose, declarative screens |
 
 Both branches share: domain layer, use cases, repositories, Hilt modules, Room-backed favorites.
 
@@ -34,9 +34,9 @@ data/           → Repository impls, remote data source, local DB (Room)
 ```bash
 git clone https://github.com/Tabishahmad/BookList-Android.git
 # XML/Fragments version
-git checkout master
+git checkout main
 # Compose version
-git checkout ComposeUI
+git checkout compose-ui
 ```
 Open in Android Studio and run.
 
